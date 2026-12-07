@@ -1,0 +1,1086 @@
+{
+  "model": "models/model_int8.tflite",
+  "size_bytes": 12552,
+  "schema_source": "tensorflow",
+  "schema_version": 3,
+  "subgraphs": 1,
+  "inputs": [
+    {
+      "index": 0,
+      "name": "serving_default_image:0",
+      "shape": [
+        1,
+        96,
+        96,
+        3
+      ],
+      "dtype": "INT8",
+      "scale": 1.0,
+      "zero_point": -128,
+      "per_channel": false
+    }
+  ],
+  "outputs": [
+    {
+      "index": 25,
+      "name": "StatefulPartitionedCall_1:0",
+      "shape": [
+        1,
+        12,
+        12,
+        2
+      ],
+      "dtype": "INT8",
+      "scale": 0.00390625,
+      "zero_point": -128,
+      "per_channel": false
+    }
+  ],
+  "operator_codes": [
+    {
+      "name": "CONV_2D",
+      "version": 3
+    },
+    {
+      "name": "DEPTHWISE_CONV_2D",
+      "version": 3
+    },
+    {
+      "name": "SOFTMAX",
+      "version": 2
+    }
+  ],
+  "operators": [
+    {
+      "index": 0,
+      "op": "CONV_2D",
+      "version": 3,
+      "inputs": [
+        0,
+        16,
+        15
+      ],
+      "outputs": [
+        17
+      ]
+    },
+    {
+      "index": 1,
+      "op": "DEPTHWISE_CONV_2D",
+      "version": 3,
+      "inputs": [
+        17,
+        14,
+        13
+      ],
+      "outputs": [
+        18
+      ]
+    },
+    {
+      "index": 2,
+      "op": "CONV_2D",
+      "version": 3,
+      "inputs": [
+        18,
+        12,
+        11
+      ],
+      "outputs": [
+        19
+      ]
+    },
+    {
+      "index": 3,
+      "op": "DEPTHWISE_CONV_2D",
+      "version": 3,
+      "inputs": [
+        19,
+        10,
+        9
+      ],
+      "outputs": [
+        20
+      ]
+    },
+    {
+      "index": 4,
+      "op": "CONV_2D",
+      "version": 3,
+      "inputs": [
+        20,
+        8,
+        7
+      ],
+      "outputs": [
+        21
+      ]
+    },
+    {
+      "index": 5,
+      "op": "DEPTHWISE_CONV_2D",
+      "version": 3,
+      "inputs": [
+        21,
+        6,
+        5
+      ],
+      "outputs": [
+        22
+      ]
+    },
+    {
+      "index": 6,
+      "op": "CONV_2D",
+      "version": 3,
+      "inputs": [
+        22,
+        4,
+        3
+      ],
+      "outputs": [
+        23
+      ]
+    },
+    {
+      "index": 7,
+      "op": "CONV_2D",
+      "version": 3,
+      "inputs": [
+        23,
+        2,
+        1
+      ],
+      "outputs": [
+        24
+      ]
+    },
+    {
+      "index": 8,
+      "op": "SOFTMAX",
+      "version": 2,
+      "inputs": [
+        24
+      ],
+      "outputs": [
+        25
+      ]
+    }
+  ],
+  "unique_ops": [
+    "CONV_2D",
+    "DEPTHWISE_CONV_2D",
+    "SOFTMAX"
+  ],
+  "tensors": [
+    {
+      "index": 0,
+      "name": "serving_default_image:0",
+      "shape": [
+        1,
+        96,
+        96,
+        3
+      ],
+      "dtype": "INT8",
+      "scale": 1.0,
+      "zero_point": -128,
+      "per_channel": false
+    },
+    {
+      "index": 1,
+      "name": "tiny_litter_fomo/conv2d_4/BiasAdd;tiny_litter_fomo/conv2d_4/convolution;tiny_litter_fomo/conv2d_4/Squeeze",
+      "shape": [
+        2
+      ],
+      "dtype": "INT32",
+      "scale": [
+        5.1197188440710306e-05,
+        5.405713454820216e-05
+      ],
+      "zero_point": [
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 2,
+      "name": "tiny_litter_fomo/conv2d_4/convolution",
+      "shape": [
+        2,
+        1,
+        1,
+        32
+      ],
+      "dtype": "INT8",
+      "scale": [
+        0.006070155184715986,
+        0.006409242283552885
+      ],
+      "zero_point": [
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 3,
+      "name": "tiny_litter_fomo/conv2d_3/Relu;tiny_litter_fomo/conv2d_3/BiasAdd;tiny_litter_fomo/conv2d_3/convolution;tiny_litter_fomo/conv2d_3/Squeeze",
+      "shape": [
+        32
+      ],
+      "dtype": "INT32",
+      "scale": [
+        8.332166908076033e-05,
+        0.00014465878484770656,
+        0.00013873609714210033,
+        8.885334682418033e-05,
+        8.776776667218655e-05,
+        9.922432946041226e-05,
+        9.319635864812881e-05,
+        0.00010161782120121643,
+        0.00013017865421716124,
+        0.0001338356378255412,
+        8.786308171693236e-05,
+        9.529054659651592e-05,
+        5.2326326112961397e-05,
+        8.182138844858855e-05,
+        7.462668145308271e-05,
+        6.04770757490769e-05,
+        8.758626790950075e-05,
+        8.83616812643595e-05,
+        4.763150718645193e-05,
+        0.00011822380474768579,
+        0.0001094428516807966,
+        7.686770550208166e-05,
+        0.00010948831186397001,
+        5.1881972467526793e-05,
+        0.00014430693408939987,
+        0.00010788687359308824,
+        7.75777007220313e-05,
+        0.00011707657540682703,
+        9.014648094307631e-05,
+        4.6530840336345136e-05,
+        0.00011061855911975726,
+        0.00010379451123299077
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 4,
+      "name": "tiny_litter_fomo/conv2d_3/convolution",
+      "shape": [
+        32,
+        1,
+        1,
+        24
+      ],
+      "dtype": "INT8",
+      "scale": [
+        0.0045188725925982,
+        0.007845433428883553,
+        0.0075242226012051105,
+        0.004818878136575222,
+        0.004760002717375755,
+        0.005381338763982058,
+        0.0050544170662760735,
+        0.005511147435754538,
+        0.007060117553919554,
+        0.007258450612425804,
+        0.0047651720233261585,
+        0.00516799371689558,
+        0.0028378693386912346,
+        0.004437506198883057,
+        0.00404730811715126,
+        0.0032799176406115294,
+        0.004750159103423357,
+        0.004792212974280119,
+        0.002583250170573592,
+        0.006411757320165634,
+        0.00593553064391017,
+        0.004168848041445017,
+        0.005937995854765177,
+        0.002813770202919841,
+        0.007826351560652256,
+        0.005851143505424261,
+        0.004207354038953781,
+        0.006349538452923298,
+        0.004889009986072779,
+        0.0025235565844923258,
+        0.005999294109642506,
+        0.005629198160022497
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 5,
+      "name": "tiny_litter_fomo/depthwise_conv2d_2/Relu;tiny_litter_fomo/depthwise_conv2d_2/BiasAdd;tiny_litter_fomo/depthwise_conv2d_2/depthwise;tiny_litter_fomo/depthwise_conv2d_2/Squeeze",
+      "shape": [
+        24
+      ],
+      "dtype": "INT32",
+      "scale": [
+        5.993759987177327e-05,
+        3.1672690965933725e-05,
+        5.666670767823234e-05,
+        8.381185762118548e-05,
+        2.0095236322958954e-05,
+        4.507655103225261e-05,
+        3.9227004890562966e-05,
+        5.309849439072423e-05,
+        2.6599522243486717e-05,
+        4.3859043216798455e-05,
+        2.385815059824381e-05,
+        3.196017860318534e-05,
+        2.3607635739608668e-05,
+        7.685631135245785e-05,
+        5.165479888091795e-05,
+        2.3459406293113716e-05,
+        2.8036856747348793e-05,
+        5.005186176276766e-05,
+        6.069714072509669e-05,
+        8.764991798670962e-05,
+        2.3092843548511155e-05,
+        4.2281331843696535e-05,
+        4.268137490726076e-05,
+        8.007366704987362e-05
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 6,
+      "name": "tiny_litter_fomo/depthwise_conv2d_2/depthwise",
+      "shape": [
+        1,
+        3,
+        3,
+        24
+      ],
+      "dtype": "INT8",
+      "scale": [
+        0.00328137562610209,
+        0.0017339700134471059,
+        0.0031023055780678988,
+        0.004588408395648003,
+        0.0011001444654539227,
+        0.002467784797772765,
+        0.0021475423127412796,
+        0.0029069583397358656,
+        0.001456231577321887,
+        0.0024011305067688227,
+        0.0013061509234830737,
+        0.0017497087828814983,
+        0.0012924361508339643,
+        0.004207616206258535,
+        0.002827920950949192,
+        0.0012843210715800524,
+        0.0015349206514656544,
+        0.0027401656843721867,
+        0.003322957782074809,
+        0.004798528738319874,
+        0.0012642530491575599,
+        0.0023147561587393284,
+        0.002336657140403986,
+        0.004383755382150412
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 7,
+      "name": "tiny_litter_fomo/conv2d_2/Relu;tiny_litter_fomo/conv2d_2/BiasAdd;tiny_litter_fomo/conv2d_2/convolution;tiny_litter_fomo/conv2d_2/Squeeze",
+      "shape": [
+        24
+      ],
+      "dtype": "INT32",
+      "scale": [
+        0.00016954218153841794,
+        0.00013051646237727255,
+        0.0001466860994696617,
+        0.00014891407045070082,
+        7.69868929637596e-05,
+        0.0001473014708608389,
+        0.0001230117486556992,
+        0.0001227997272508219,
+        8.644365152576938e-05,
+        0.0001067252378561534,
+        7.83181531005539e-05,
+        0.0001355637941742316,
+        7.726941112196073e-05,
+        0.0001511846057837829,
+        0.000154247201862745,
+        0.00014561082934960723,
+        0.00014587451005354524,
+        0.00012992873962502927,
+        0.00013344833860173821,
+        0.00013269278861116618,
+        7.457929314114153e-05,
+        0.00017301345360465348,
+        0.000127110950415954,
+        0.00012992561096325517
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 8,
+      "name": "tiny_litter_fomo/conv2d_2/convolution",
+      "shape": [
+        24,
+        1,
+        1,
+        16
+      ],
+      "dtype": "INT8",
+      "scale": [
+        0.0065961903892457485,
+        0.005077859852463007,
+        0.005706953816115856,
+        0.00579363526776433,
+        0.0029952439945191145,
+        0.005730895325541496,
+        0.004785881843417883,
+        0.004777633119374514,
+        0.0033631674014031887,
+        0.004152240697294474,
+        0.003047037636861205,
+        0.0052742306143045425,
+        0.0030062354635447264,
+        0.005881972145289183,
+        0.006001125555485487,
+        0.0056651197373867035,
+        0.005675378255546093,
+        0.0050549935549497604,
+        0.005191926844418049,
+        0.0051625315099954605,
+        0.00290157413110137,
+        0.006731242872774601,
+        0.004945365246385336,
+        0.005054872017353773
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 9,
+      "name": "tiny_litter_fomo/depthwise_conv2d_1/Relu;tiny_litter_fomo/depthwise_conv2d_1/BiasAdd;tiny_litter_fomo/depthwise_conv2d_1/depthwise;tiny_litter_fomo/depthwise_conv2d_1/Squeeze",
+      "shape": [
+        16
+      ],
+      "dtype": "INT32",
+      "scale": [
+        4.4136842916486785e-05,
+        2.5265879230573773e-05,
+        9.548138768877834e-05,
+        3.2225812901742756e-05,
+        4.1461589717073366e-05,
+        4.027171598863788e-05,
+        3.734717392944731e-05,
+        2.3283953851205297e-05,
+        3.0333161703310907e-05,
+        2.2688396711600944e-05,
+        3.47208660969045e-05,
+        7.738749263808131e-05,
+        2.950221096398309e-05,
+        4.651760173146613e-05,
+        2.3446498744306155e-05,
+        3.477982681943104e-05
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 10,
+      "name": "tiny_litter_fomo/depthwise_conv2d_1/depthwise",
+      "shape": [
+        1,
+        3,
+        3,
+        16
+      ],
+      "dtype": "INT8",
+      "scale": [
+        0.002714583883062005,
+        0.0015539478044956923,
+        0.005872468929737806,
+        0.0019820102024823427,
+        0.002550045493990183,
+        0.002476863795891404,
+        0.002296993276104331,
+        0.0014320517657324672,
+        0.001865604892373085,
+        0.0013954227324575186,
+        0.0021354653872549534,
+        0.004759625531733036,
+        0.001814498333260417,
+        0.0028610096778720617,
+        0.0014420489314943552,
+        0.0021390917245298624
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 11,
+      "name": "tiny_litter_fomo/conv2d_1/Relu;tiny_litter_fomo/conv2d_1/BiasAdd;tiny_litter_fomo/conv2d_1/convolution;tiny_litter_fomo/conv2d_1/Squeeze",
+      "shape": [
+        16
+      ],
+      "dtype": "INT32",
+      "scale": [
+        9.658867202233523e-05,
+        3.06689107674174e-05,
+        6.956871220609173e-05,
+        4.6587734686909243e-05,
+        9.373378270538524e-05,
+        7.610784086864442e-05,
+        7.54187858547084e-05,
+        3.883654062519781e-05,
+        8.789178536972031e-05,
+        5.554145900532603e-05,
+        7.468682451872155e-05,
+        4.064001768711023e-05,
+        5.96704994677566e-05,
+        4.4689928472507745e-05,
+        3.901042146026157e-05,
+        9.194826998282224e-05
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 12,
+      "name": "tiny_litter_fomo/conv2d_1/convolution",
+      "shape": [
+        16,
+        1,
+        1,
+        8
+      ],
+      "dtype": "INT8",
+      "scale": [
+        0.007591372821480036,
+        0.002410418586805463,
+        0.005467743147164583,
+        0.003661556402221322,
+        0.007366993464529514,
+        0.0059816851280629635,
+        0.005927528720349073,
+        0.003052352461963892,
+        0.0069078425876796246,
+        0.0043652732856571674,
+        0.005870000459253788,
+        0.0031940964981913567,
+        0.00468979449942708,
+        0.003512398572638631,
+        0.003066018456593156,
+        0.007226661313325167
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 13,
+      "name": "tiny_litter_fomo/depthwise_conv2d/Relu;tiny_litter_fomo/depthwise_conv2d/BiasAdd;tiny_litter_fomo/depthwise_conv2d/depthwise;tiny_litter_fomo/depthwise_conv2d/Squeeze",
+      "shape": [
+        8
+      ],
+      "dtype": "INT32",
+      "scale": [
+        2.7680602215696126e-05,
+        2.6998795874533243e-05,
+        2.2769201677874662e-05,
+        5.5668311688350514e-05,
+        3.217026824131608e-05,
+        2.527875949454028e-05,
+        2.9740436730207875e-05,
+        7.550174632342532e-05
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 14,
+      "name": "tiny_litter_fomo/depthwise_conv2d/depthwise",
+      "shape": [
+        1,
+        3,
+        3,
+        8
+      ],
+      "dtype": "INT8",
+      "scale": [
+        0.002400361467152834,
+        0.0023412376176565886,
+        0.0019744625315070152,
+        0.0048273541033267975,
+        0.0027896889951080084,
+        0.0021920823492109776,
+        0.002578982850536704,
+        0.006547237746417522
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 15,
+      "name": "tiny_litter_fomo/conv2d/Relu;tiny_litter_fomo/conv2d/BiasAdd;tiny_litter_fomo/conv2d/convolution;tiny_litter_fomo/conv2d/Squeeze",
+      "shape": [
+        8
+      ],
+      "dtype": "INT32",
+      "scale": [
+        1.1096657544840127e-05,
+        1.0604749149933923e-05,
+        7.512003776355414e-06,
+        1.1816655387519859e-05,
+        1.0026625204773154e-05,
+        1.0906989700742997e-05,
+        1.1630652807070874e-05,
+        1.171748954220675e-05
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 16,
+      "name": "tiny_litter_fomo/conv2d/Relu;tiny_litter_fomo/conv2d/BiasAdd;tiny_litter_fomo/conv2d/convolution;tiny_litter_fomo/conv2d/Squeeze1",
+      "shape": [
+        8,
+        3,
+        3,
+        3
+      ],
+      "dtype": "INT8",
+      "scale": [
+        1.1096657544840127e-05,
+        1.0604749149933923e-05,
+        7.512003776355414e-06,
+        1.1816655387519859e-05,
+        1.0026625204773154e-05,
+        1.0906989700742997e-05,
+        1.1630652807070874e-05,
+        1.171748954220675e-05
+      ],
+      "zero_point": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_channel": true
+    },
+    {
+      "index": 17,
+      "name": "tiny_litter_fomo/conv2d/Relu;tiny_litter_fomo/conv2d/BiasAdd;tiny_litter_fomo/conv2d/convolution;tiny_litter_fomo/conv2d/Squeeze2",
+      "shape": [
+        1,
+        48,
+        48,
+        8
+      ],
+      "dtype": "INT8",
+      "scale": 0.011531847529113293,
+      "zero_point": -128,
+      "per_channel": false
+    },
+    {
+      "index": 18,
+      "name": "tiny_litter_fomo/depthwise_conv2d/Relu;tiny_litter_fomo/depthwise_conv2d/BiasAdd;tiny_litter_fomo/depthwise_conv2d/depthwise;tiny_litter_fomo/depthwise_conv2d/Squeeze1",
+      "shape": [
+        1,
+        24,
+        24,
+        8
+      ],
+      "dtype": "INT8",
+      "scale": 0.012723478488624096,
+      "zero_point": -128,
+      "per_channel": false
+    },
+    {
+      "index": 19,
+      "name": "tiny_litter_fomo/conv2d_1/Relu;tiny_litter_fomo/conv2d_1/BiasAdd;tiny_litter_fomo/conv2d_1/convolution;tiny_litter_fomo/conv2d_1/Squeeze1",
+      "shape": [
+        1,
+        24,
+        24,
+        16
+      ],
+      "dtype": "INT8",
+      "scale": 0.01625915616750717,
+      "zero_point": -128,
+      "per_channel": false
+    },
+    {
+      "index": 20,
+      "name": "tiny_litter_fomo/depthwise_conv2d_1/Relu;tiny_litter_fomo/depthwise_conv2d_1/BiasAdd;tiny_litter_fomo/depthwise_conv2d_1/depthwise;tiny_litter_fomo/depthwise_conv2d_1/Squeeze1",
+      "shape": [
+        1,
+        12,
+        12,
+        16
+      ],
+      "dtype": "INT8",
+      "scale": 0.02570304647088051,
+      "zero_point": -128,
+      "per_channel": false
+    },
+    {
+      "index": 21,
+      "name": "tiny_litter_fomo/conv2d_2/Relu;tiny_litter_fomo/conv2d_2/BiasAdd;tiny_litter_fomo/conv2d_2/convolution;tiny_litter_fomo/conv2d_2/Squeeze1",
+      "shape": [
+        1,
+        12,
+        12,
+        24
+      ],
+      "dtype": "INT8",
+      "scale": 0.018265997990965843,
+      "zero_point": -128,
+      "per_channel": false
+    },
+    {
+      "index": 22,
+      "name": "tiny_litter_fomo/depthwise_conv2d_2/Relu;tiny_litter_fomo/depthwise_conv2d_2/BiasAdd;tiny_litter_fomo/depthwise_conv2d_2/depthwise;tiny_litter_fomo/depthwise_conv2d_2/Squeeze1",
+      "shape": [
+        1,
+        12,
+        12,
+        24
+      ],
+      "dtype": "INT8",
+      "scale": 0.01843859627842903,
+      "zero_point": -128,
+      "per_channel": false
+    },
+    {
+      "index": 23,
+      "name": "tiny_litter_fomo/conv2d_3/Relu;tiny_litter_fomo/conv2d_3/BiasAdd;tiny_litter_fomo/conv2d_3/convolution;tiny_litter_fomo/conv2d_3/Squeeze1",
+      "shape": [
+        1,
+        12,
+        12,
+        32
+      ],
+      "dtype": "INT8",
+      "scale": 0.008434247225522995,
+      "zero_point": -128,
+      "per_channel": false
+    },
+    {
+      "index": 24,
+      "name": "tiny_litter_fomo/conv2d_4/BiasAdd;tiny_litter_fomo/conv2d_4/convolution;tiny_litter_fomo/conv2d_4/Squeeze1",
+      "shape": [
+        1,
+        12,
+        12,
+        2
+      ],
+      "dtype": "INT8",
+      "scale": 0.023873871192336082,
+      "zero_point": 16,
+      "per_channel": false
+    },
+    {
+      "index": 25,
+      "name": "StatefulPartitionedCall_1:0",
+      "shape": [
+        1,
+        12,
+        12,
+        2
+      ],
+      "dtype": "INT8",
+      "scale": 0.00390625,
+      "zero_point": -128,
+      "per_channel": false
+    }
+  ],
+  "firmware_registered_ops": [
+    "AddConv2D",
+    "AddDepthwiseConv2D",
+    "AddSoftmax",
+    "AddMul",
+    "AddQuantize",
+    "AddDequantize",
+    "AddReshape",
+    "AddAdd"
+  ],
+  "firmware_extra_ops": [
+    "AddAdd",
+    "AddDequantize",
+    "AddMul",
+    "AddQuantize",
+    "AddReshape"
+  ]
+}

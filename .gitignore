@@ -1,0 +1,20 @@
+# Dataset and archives (too big for GitHub: download from Roboflow, see README)
+dataset/
+*.rar
+*.zip
+TUN-MED-MAR-UAV-LITTER*
+
+# Build outputs and caches
+ESP32_Litter_Detection/.pio/
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+tmp/
+
+# Organiser's document (not ours to redistribute)
+Challenge_1_Coastal-FoundationSeg_GREENATHON_1.0.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*

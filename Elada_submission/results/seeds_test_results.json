@@ -1,0 +1,18 @@
+{
+ "note": "Only seed 0 was trained in the time available (one 160 px run = 28 min on CPU). Seeds 1-4: python code/training_evaluation/train_fomo_v2.py --dataset dataset --size 160 --epochs 18 --classes 7 --balance rfs --seed N",
+ "runs": [
+  {
+   "seed": 0,
+   "mask_mAP50_95_7classes": 0.08396173054210883,
+   "mask_mAP50_7classes": 0.22026266100013833,
+   "mask_mAP50_95_litter": 0.11487341403180565,
+   "mIoU": 0.7302073946110829,
+   "object_precision": 0.8461246200607903,
+   "object_recall": 0.6766940139775144,
+   "object_f1": 0.7519837919972986,
+   "threshold": 0.8
+  }
+ ],
+ "mean": null,
+ "std": null
+}
